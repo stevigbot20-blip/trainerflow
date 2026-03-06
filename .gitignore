@@ -1,0 +1,39 @@
+# Next.js
+*.tsbuildinfo
+.next/
+
+# Node modules
+node_modules/
+
+# Environment variables
+.env.local
+.env
+
+# Build artifacts
+out/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Build logs
+.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies
+package-lock.json
+yarn.lock
+
+# Other
+.DS_Store
+Thumbs.db
+.vercel

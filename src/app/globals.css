@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Responsive root font size that scales with viewport but stays reasonable */
+html {
+  font-size: calc(14px + 0.25vw) !important;
+}
+
+/* Prevent horizontal scroll */
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Global background with purple gradient */
+body {
+  background: linear-gradient(135deg, #0f111a 0%, #1e2332 100%);
+  color: #cbd5e1;
+}
+
+/* Glassmorphism utilities */
+.glass-card {
+  @apply bg-[rgba(255,255,255,0.05)] backdrop-blur-md border border-[#1e2332] hover:border-[#a78bfa]/30;
+}
+
+.glass-input {
+  @apply bg-[#1e2332]/40 backdrop-blur-sm border border-[rgba(255,255,255,0.1)] focus:border-[#a78bfa]/50;
+}
+
+/* Purple accent utilities */
+.purple-gradient {
+  @apply bg-gradient-to-r from-[#a78bfa] to-[#7c3aed];
+}
+
+.purple-gradient-light {
+  @apply bg-gradient-to-r from-[#a78bfa] to-[#c4b5fd];
+}
+
+.purple-text {
+  @apply text-[#a78bfa];
+}
+
+.purple-border {
+  @apply border-[#a78bfa];
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-[#a78bfa] to-[#7c3aed] text-white px-6 py-3 rounded-lg font-semibold hover:shadow-[#a78bfa]/30 transition-all duration-200;
+}
+
+.btn-primary:hover {
+  @apply transform -translate-y-1;
+}
